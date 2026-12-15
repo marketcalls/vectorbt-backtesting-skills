@@ -496,6 +496,12 @@ CRYPTO_SECRET_KEY=
 
 US market data via yfinance does not require an API key.
 
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
+
 ## License
 
 MIT
